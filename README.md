@@ -11,13 +11,19 @@ I use GitHub to document what I built, how I tested it, and what the results sho
 
 The projects below are some of the work I have chosen to feature. To view all of my public repositories, visit [my repositories page](https://github.com/hypnatiq?tab=repositories).
 
-## Networking and Support Projects
+## Featured projects
 
 ### [Hypnatiq Network Observatory](https://github.com/hypnatiq/hypnatiq-network-observatory)
 
 HypNO is my Windows endpoint and network-investigation project. It connects live TCP and UDP activity and imported packet captures to process, service, executable, publisher, signature, destination, and provider context when that evidence is available.
 
 During each investigation, I keep confirmed local activity separate from third-party reports. The user reviews the findings and chooses Allow or Block. HypNO can then write a reversible rule to Windows Defender Firewall with Advanced Security and record the change.
+
+### [GunZ Aim and Movement Guide](https://github.com/hypnatiq/rapid-trigger-for-gunz)
+
+I use the same approach to coaching players that I use when training new support technicians. I ask them to show me where they get stuck, break the task into smaller steps, and give them a way to check their own work.
+
+In [the guide](https://gunz-guide.netlify.app/), I start with a player standing still and tracking a moving target. Then I add walking and a dash. Comparing where the first two shots land helps the player see when they lose the target and decide what to practice next.
 
 ### [Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)
 
@@ -47,7 +53,6 @@ I do not treat generated output as proof. I keep requirements, privacy limits, e
 - [HypBot Discord Server Builder](https://github.com/hypnatiq/hypbot-discord-server-builder) explains how I stage, verify, and recover Discord server changes while keeping live credentials, IDs, member data, and private source out of the public repository.
 - [Hypnatiq DPI Calibrator](https://github.com/hypnatiq/hypnatiq-dpi-calibrator) documents my Windows calibration method, Raw Input checks, settings recovery, repeated testing, and the limits of a personal recommendation.
 - [Project Handoff Verification Toolkit](https://github.com/hypnatiq/project-handoff-verification-toolkit) contains the PowerShell scripts I use to create SHA-256 manifests, verify transferred folders, and compare returned project trees.
-- [Rapid Trigger for GunZ](https://github.com/hypnatiq/rapid-trigger-for-gunz) is a community guide and personal testing notebook. It records starting settings, controlled changes, test results, and rollback points. It remains on GitHub but is not part of my current resume or LinkedIn project lineup.
 
 ## Current direction
 
