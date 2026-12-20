@@ -7,6 +7,10 @@ I work in endpoint and systems support. When a site loses connectivity, I start 
 
 I’ve documented more than 2,000 support tickets, written knowledge base articles and trained new technicians. My day-to-day work has included Windows, Microsoft 365, identity and device support, Cisco Meraki, DHCP and DNS troubleshooting. I’m building on that experience through hands-on networking projects.
 
+## How I troubleshoot and train others
+
+When I train a technician, I ask them to show me where they got stuck. We walk through what still works, change one thing and check the original problem again. Then I have them repeat the steps on their own and explain what told them the fix worked.
+
 ## Featured projects
 
 ### [Hypnatiq Network Observatory](https://github.com/hypnatiq/hypnatiq-network-observatory)
@@ -17,9 +21,9 @@ HypNO brings together live TCP and UDP activity, packet captures and available p
 
 ### [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)
 
-I could track a player while standing still, then miss my next shot as soon as I dashed. In [the guide](https://gunz-guide.netlify.app/), I show players how to narrow that down. We start with two shots while standing still, repeat the drill while walking, then add a dash. When does the second shot start to miss?
+I built [this community guide](https://gunz-guide.netlify.app/) around a problem I had in GunZ. I could land my first shot after a turn and lose the player on the second. Was I losing track of them when I moved or when I switched weapons?
 
-I use the same approach when I train support technicians. I ask them to walk me through what happened, work on the step that gave them trouble and have them repeat it on their own.
+I turned that question into a drill. Players follow a moving target while standing still, then add one action at a time. I show them what to watch for, how to repeat the test and when to go back to a previous setting.
 
 ### [Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)
 
