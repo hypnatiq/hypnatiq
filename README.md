@@ -3,9 +3,11 @@
 </p>
 
 
-I work in endpoint and systems support. When a site loses connectivity, I start by finding out who is affected and what still works. At CubeSmart, I worked with people on site to trace cables and identify switch ports. If we needed a technician, I used my notes to walk them through what I had checked and what we needed to test next.
+I support Windows endpoints across 29 clinical offices. I use Microsoft Intune and PXE imaging to deploy workstations and troubleshoot access issues in Active Directory, Microsoft Entra ID and Microsoft 365.
 
-I’ve documented more than 2,000 support tickets, written knowledge base articles and trained new technicians. My day-to-day work has included Windows, Microsoft 365, identity and device support, Cisco Meraki, DHCP and DNS troubleshooting. I’m building on that experience through hands-on networking projects.
+At CubeSmart, I supported a network of more than 1,500 locations. When a whole site went offline, I compared what I could see in Cisco Meraki with what people on site could trace back to a switch. If we needed a technician, I used those findings to guide the next round of testing.
+
+I’ve documented more than 2,000 tickets, written over 30 knowledge base articles and trained new technicians. [See how I work through a site outage and a Windows deployment](https://github.com/hypnatiq/it-support-documentation-portfolio#how-i-approach-two-common-support-problems).
 
 ## How I troubleshoot and train others
 
@@ -23,11 +25,11 @@ HypNO brings together live TCP and UDP activity, packet captures and available p
 
 I built [this community guide](https://gunz-guide.netlify.app/) around a problem I had in GunZ. I could land my first shot after a turn and lose the player on the second. Was I losing track of them when I moved or when I switched weapons?
 
-I turned that question into a drill. Players follow a moving target while standing still, then add one action at a time. I show them what to watch for, how to repeat the test and when to go back to a previous setting.
+I turned that question into a drill. The [community guide](https://gunz-guide.netlify.app/) includes 14 videos. Players follow a moving target while standing still, then add one action at a time. I show them what to watch for, how to repeat the test and when to go back to a previous setting.
 
 ### [Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)
 
-I built an isolated Hyper-V lab to test my home network design before buying hardware. I use Windows Server for identity, DNS and Group Policy, OPNsense to separate networks and FreeRADIUS to test certificate-based access. I document what failed, what I changed and how I verified the fix.
+I built an isolated Hyper-V lab to test my home network design before buying hardware. I use Windows Server for identity, DNS and Group Policy, OPNsense to separate networks and FreeRADIUS to test certificate-based access. One [failed DNS test](https://github.com/hypnatiq/enterprise-home-network-virtual-lab#what-failed-and-what-i-learned) taught me to check how the reply gets back to the client.
 
 ### [AstrasGunZ Network Traffic Analysis Case Study](https://github.com/hypnatiq/network-traffic-analysis-case-study)
 
