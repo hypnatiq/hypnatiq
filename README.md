@@ -2,17 +2,13 @@
   <img src="./github-profile-hero.svg?v=c3b329da" alt="Hanzley Philippeaux GitHub introduction with the Hypnatiq eye-vortex logo" width="100%">
 </p>
 
+**[Explore my IT Support Portfolio](https://github.com/hypnatiq/it-support-documentation-portfolio)**
+
+I tested two laptops and cleared one for reuse. The other still wouldn’t charge. [Read the case notes](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies) to see how I checked the results and what I documented for the next technician.
+
 I’ve spent more than three years in desktop and endpoint support. My team supports 29 cardiology offices. I visit sites to upgrade Windows workstations, troubleshoot laptops and help staff with EKG machines and fax lines.
 
 At CubeSmart, I averaged more than 25 tickets a day and 92% weekly SLA compliance. When an entire site went offline, I worked with staff and field technicians to trace the connections and decide what to test next.
-
-**Where to start**
-
-- [HypNO](https://github.com/hypnatiq/hypnatiq-network-observatory) shows how I trace a Windows network connection back to an application.
-- [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide) shows how I teach players to check whether keyboard timing affects their aim while moving.
-- [My Hyper-V lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab) shows what I checked when a DNS request failed.
-- [Traffic analysis](https://github.com/hypnatiq/network-traffic-analysis-case-study) shows what I learned from three Wireshark captures.
-- [Two laptop case studies](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies) show why I cleared one laptop for reuse and followed up on a repair estimate for the other.
 
 ## How I support users
 
@@ -34,19 +30,23 @@ When I train a fellow technician, I ask them to show me where they got stuck. We
 
 [See how I troubleshoot a site outage and a Windows deployment](https://github.com/hypnatiq/it-support-documentation-portfolio#how-i-approach-two-common-support-problems).
 
-## Featured projects
+## IT Support Portfolio
 
-### [Hypnatiq Network Observatory](https://github.com/hypnatiq/hypnatiq-network-observatory)
+### [Desktop and field support cases](https://github.com/hypnatiq/it-support-documentation-portfolio)
 
-I built [HypNO](https://hyp-no.netlify.app/) because I wanted to know which application opened an unfamiliar network connection on my Windows PC. I compare TCP connections and UDP endpoints with packet captures and check the process, service and publisher details Windows can provide.
-
-HypNO shows what happened on the PC separately from what outside reputation services report. The user can review a connection, apply a Windows Firewall rule and undo that change later.
+I write my notes so the next technician can pick up where I left off. I included two laptop cases, guides for printers, VPNs and network cameras, and an example of how I helped staff trace cables, find an extra router and verify payments on two workstations.
 
 ### [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)
 
 I wrote [this community guide](https://gunz-guide.netlify.app/) for new and veteran GunZ players learning to use Hall Effect keyboards. A player can aim accurately while standing still and miss once they start moving. If a key registers or resets earlier or later than expected, it can change where the player stops and where the crosshair lines up when they fire.
 
 I tested one setting at a time and turned my notes into step-by-step lessons and 14 videos. Players compare standing aim, walking and dashing, check key timing with the [Rapid Trigger Cycle Tester](https://gunz-guide.netlify.app/rapid-trigger-cycle-tester.html) and repeat the test in full matches.
+
+### [Hypnatiq Network Observatory](https://github.com/hypnatiq/hypnatiq-network-observatory)
+
+I built [HypNO](https://hyp-no.netlify.app/) because I wanted to know which application opened an unfamiliar network connection on my Windows PC. I compare TCP connections and UDP endpoints with packet captures and check the process, service and publisher details Windows can provide.
+
+HypNO shows what happened on the PC separately from what outside reputation services report. The user can review a connection, apply a Windows Firewall rule and undo that change later.
 
 ### [Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)
 
@@ -57,10 +57,6 @@ I built an isolated Hyper-V lab to test my home network design before buying har
 I used Wireshark to review three sessions with the AstrasGZ game client on my Windows PC. I imported 120,656 packet records from the longest capture into a local Flask and SQLite viewer. I filtered the records by protocol, port, destination and time.
 
 I could see where the traffic went. To identify which application opened a connection, I still needed to match it to a process on the PC. That question helped shape HypNO.
-
-### [IT Support Documentation Portfolio](https://github.com/hypnatiq/it-support-documentation-portfolio)
-
-I write my notes so the next technician can pick up where I left off. I included two laptop cases, guides for printers, VPNs and network cameras, and an example of how I helped staff trace cables, find an extra router and verify payments on two workstations.
 
 ## How I use AI
 
