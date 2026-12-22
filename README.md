@@ -2,7 +2,9 @@
   <img src="./github-profile-hero.svg?v=c3b329da" alt="Hanzley Philippeaux GitHub introduction with the Hypnatiq eye-vortex logo" width="100%">
 </p>
 
-I work in desktop and endpoint support. I deploy Windows workstations across 29 clinical offices using PXE imaging and Microsoft Intune. I troubleshoot sign-in and access issues in Active Directory, Microsoft Entra ID and Microsoft 365.
+I support staff by phone and in person at cardiology offices. My team covers 29 offices. I visit sites to upgrade Windows 10 workstations to Windows 11, deliver equipment and troubleshoot laptops, EKG machines and fax lines. I use PXE and Microsoft Intune to deploy workstations and check sign-in and access issues in Active Directory, Microsoft Entra ID and Microsoft 365.
+
+How do I know when a laptop is ready to go back into service? [Here’s how I tested two laptops](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies). One passed four restarts after I reimaged it. The other still wouldn’t charge, so I documented the results and followed up on a repair estimate.
 
 I also manage the disposal of retired IT equipment. I reorganized the storage area and standardized the disposal procedures on schedule, then reported the results to IT leadership.
 
@@ -46,7 +48,7 @@ I could see where the traffic went. To identify which application opened a conne
 
 ### [IT Support Documentation Portfolio](https://github.com/hypnatiq/it-support-documentation-portfolio)
 
-I wrote guides for Windows printers, VPNs and network cameras so another technician can pick up a ticket without starting over. In one case study, I explain how I helped site staff trace cables, find an extra router and verify payments on two workstations. I removed identifying details before publishing the examples.
+I write my notes so the next technician can pick up where I left off. I included two laptop cases, guides for printers, VPNs and network cameras, and an example of how I helped staff trace cables, find an extra router and verify payments on two workstations.
 
 ## How I use AI
 
