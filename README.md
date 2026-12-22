@@ -26,13 +26,15 @@ I use the same approach in IT. If a site can’t process payments and another em
 
 When I train a fellow technician, I ask them to show me where they got stuck. We check what still works, change one thing and repeat the task that failed. Then I ask them to explain what the result tells them and what they’d check next.
 
-[See how I troubleshoot a site outage and a Windows deployment](https://github.com/hypnatiq/it-support-documentation-portfolio#how-i-approach-two-common-support-problems).
+In [five laptop case studies](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies), I explain how I decided what to test next. I cleared one laptop for reuse after four error-free restarts. Another shut down when I unplugged it, so I documented the charging issue for a repair estimate.
 
 ## IT Support Portfolio
 
 ### [Desktop and field support cases](https://github.com/hypnatiq/it-support-documentation-portfolio)
 
-I write my notes so the next technician can pick up where I left off. I included two laptop cases, guides for printers, VPNs and network cameras, and an example of how I helped staff trace cables, find an extra router and verify payments on two workstations.
+A laptop came in labeled for imaging. A teammate found a disabled computer account in Active Directory. Once the account was re-enabled, I verified that I could sign in to the domain.
+
+I also documented how I helped staff trace cables, find an extra router and verify payments on two workstations. My guides cover printers, VPNs and network cameras.
 
 ### [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)
 
