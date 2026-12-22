@@ -2,15 +2,27 @@
   <img src="./github-profile-hero.svg?v=c3b329da" alt="Hanzley Philippeaux GitHub introduction with the Hypnatiq eye-vortex logo" width="100%">
 </p>
 
-I support staff by phone and in person at cardiology offices. My team covers 29 offices. I visit sites to upgrade Windows 10 workstations to Windows 11, deliver equipment and troubleshoot laptops, EKG machines and fax lines. I use PXE and Microsoft Intune to deploy workstations and check sign-in and access issues in Active Directory, Microsoft Entra ID and Microsoft 365.
+I’ve spent more than three years in desktop and endpoint support. My team supports 29 cardiology offices. I visit sites to upgrade Windows workstations, troubleshoot laptops and help staff with EKG machines and fax lines.
 
-How do I know when a laptop is ready to go back into service? [Here’s how I tested two laptops](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies). One passed four restarts after I reimaged it. The other still wouldn’t charge, so I documented the results and followed up on a repair estimate.
+At CubeSmart, I averaged more than 25 tickets a day and 92% weekly SLA compliance. When an entire site went offline, I worked with staff and field technicians to trace the connections and decide what to test next.
+
+**Where to start**
+
+- [HypNO](https://github.com/hypnatiq/hypnatiq-network-observatory) shows how I trace a Windows network connection back to an application.
+- [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide) shows how I teach a troubleshooting method through 14 practice videos.
+- [My Hyper-V lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab) shows what I checked when a DNS request failed.
+- [Traffic analysis](https://github.com/hypnatiq/network-traffic-analysis-case-study) shows what I learned from three Wireshark captures.
+- [Two laptop case studies](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies) show why I cleared one laptop for reuse and followed up on a repair estimate for the other.
+
+## How I support users
+
+I use PXE and Microsoft Intune to deploy workstations. I troubleshoot sign-in and access issues in Active Directory, Microsoft Entra ID and Microsoft 365.
 
 I also manage the disposal of retired IT equipment. I reorganized the storage area and standardized the disposal procedures on schedule, then reported the results to IT leadership.
 
 At CubeSmart, I was part of the remote IT support team for a company with 1,500+ locations. When a site went offline, I compared what I could see in Cisco Meraki Dashboard with what staff could trace back to a switch port. If we needed a field technician, I walked them through what I’d already checked and used their findings to decide what to test next.
 
-Each of my 20 to 25 daily calls generated a ticket. Freshservice also assigned tickets through a round-robin system. I averaged more than 25 tickets a day and 92% weekly SLA compliance. I documented 2,000+ support tickets, wrote 30+ knowledge base articles and trained fellow technicians.
+Each of my 20 to 25 daily calls generated a ticket. Freshservice also assigned tickets through a round-robin system. I documented 2,000+ support tickets, wrote 30+ knowledge base articles and trained fellow technicians.
 
 ## How I prioritize requests and train others
 
