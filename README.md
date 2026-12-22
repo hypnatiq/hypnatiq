@@ -4,8 +4,6 @@
 
 **[Explore my IT Support Portfolio](https://github.com/hypnatiq/it-support-documentation-portfolio)**
 
-I tested two laptops and cleared one for reuse. The other still wouldn’t charge. [Read the case notes](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies) to see how I checked the results and what I documented for the next technician.
-
 I’ve spent more than three years in desktop and endpoint support. My team supports 29 cardiology offices. I visit sites to upgrade Windows workstations, troubleshoot laptops and help staff with EKG machines and fax lines.
 
 At CubeSmart, I averaged more than 25 tickets a day and 92% weekly SLA compliance. When an entire site went offline, I worked with staff and field technicians to trace the connections and decide what to test next.
