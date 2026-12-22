@@ -9,7 +9,7 @@ At CubeSmart, I averaged more than 25 tickets a day and 92% weekly SLA complianc
 **Where to start**
 
 - [HypNO](https://github.com/hypnatiq/hypnatiq-network-observatory) shows how I trace a Windows network connection back to an application.
-- [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide) shows how I teach a troubleshooting method through 14 practice videos.
+- [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide) shows how I taught new and veteran players to test Hall Effect keyboard settings.
 - [My Hyper-V lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab) shows what I checked when a DNS request failed.
 - [Traffic analysis](https://github.com/hypnatiq/network-traffic-analysis-case-study) shows what I learned from three Wireshark captures.
 - [Two laptop case studies](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies) show why I cleared one laptop for reuse and followed up on a repair estimate for the other.
@@ -44,9 +44,9 @@ HypNO shows what happened on the PC separately from what outside reputation serv
 
 ### [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)
 
-I built [this community guide](https://gunz-guide.netlify.app/) around a problem I had in GunZ. I could land shots while standing still or walking. When I dashed, I’d sometimes undershoot or overshoot my target. My crosshair would stop short of the other player or move past them.
+I wrote [this community guide](https://gunz-guide.netlify.app/) for new and veteran GunZ players learning to use Hall Effect keyboards. I tested one setting at a time, compared results in full matches and turned my notes into step-by-step lessons and 14 videos.
 
-The guide includes 14 videos that show players how to test their aim. Players track a moving target while standing still, then repeat the drill while walking and dashing. I also built a [Rapid Trigger Cycle Tester](https://gunz-guide.netlify.app/rapid-trigger-cycle-tester.html) so they can test one keyboard setting at a time before trying it in a match.
+I also built a [Rapid Trigger Cycle Tester](https://gunz-guide.netlify.app/rapid-trigger-cycle-tester.html). Players can see when a key registers and resets, try a single change and then check whether it helps during a match.
 
 ### [Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)
 
