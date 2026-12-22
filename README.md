@@ -9,7 +9,7 @@ At CubeSmart, I averaged more than 25 tickets a day and 92% weekly SLA complianc
 **Where to start**
 
 - [HypNO](https://github.com/hypnatiq/hypnatiq-network-observatory) shows how I trace a Windows network connection back to an application.
-- [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide) shows how I taught new and veteran players to test Hall Effect keyboard settings.
+- [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide) shows how I teach players to check whether keyboard timing affects their aim while moving.
 - [My Hyper-V lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab) shows what I checked when a DNS request failed.
 - [Traffic analysis](https://github.com/hypnatiq/network-traffic-analysis-case-study) shows what I learned from three Wireshark captures.
 - [Two laptop case studies](https://github.com/hypnatiq/it-support-documentation-portfolio#case-studies) show why I cleared one laptop for reuse and followed up on a repair estimate for the other.
@@ -44,9 +44,9 @@ HypNO shows what happened on the PC separately from what outside reputation serv
 
 ### [GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)
 
-I wrote [this community guide](https://gunz-guide.netlify.app/) for new and veteran GunZ players learning to use Hall Effect keyboards. I tested one setting at a time, compared results in full matches and turned my notes into step-by-step lessons and 14 videos.
+I wrote [this community guide](https://gunz-guide.netlify.app/) for new and veteran GunZ players learning to use Hall Effect keyboards. A player can aim accurately while standing still and miss once they start moving. If a key registers or resets earlier or later than expected, it can change where the player stops and where the crosshair lines up when they fire.
 
-I also built a [Rapid Trigger Cycle Tester](https://gunz-guide.netlify.app/rapid-trigger-cycle-tester.html). Players can see when a key registers and resets, try a single change and then check whether it helps during a match.
+I tested one setting at a time and turned my notes into step-by-step lessons and 14 videos. Players compare standing aim, walking and dashing, check key timing with the [Rapid Trigger Cycle Tester](https://gunz-guide.netlify.app/rapid-trigger-cycle-tester.html) and repeat the test in full matches.
 
 ### [Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)
 
