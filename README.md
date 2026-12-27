@@ -6,14 +6,17 @@ My projects cover hands-on IT support, technical training, Windows network inves
 
 ## Projects
 
+- **[Windows 11 Workstation Rebuild and Firewall Hardening](https://github.com/hypnatiq/windows-11-workstation-hardening)**  
+  A clean Windows 11 Pro rebuild followed by application-by-application firewall review. I documented 99 custom ESET rules, researched public destinations and IP reputation, and restored Start and Search after tracing the failure to an IPv6 loopback rule.
+
 - **[IT Support Documentation Portfolio](https://github.com/hypnatiq/it-support-documentation-portfolio)**  
-  Desktop and field support cases, troubleshooting guides, and technician-ready notes. The newest case follows a Windows 11 rebuild, endpoint hardening review, and a 99-rule ESET firewall analysis.
+  Desktop and field support cases, troubleshooting guides, and technician-ready notes. The newest troubleshooting entry explains how saved firewall screenshots led me back to the IPv6 loopback setting that restored Start and Search during the workstation hardening project.
 
 - **[GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)**  
   A community guide with written drills, 14 videos, and a browser-based key timing tester for new and veteran GunZ players learning to use Hall Effect keyboards. [Open the live guide](https://gunz-guide.netlify.app/).
 
 - **[Hypnatiq Network Observatory](https://github.com/hypnatiq/hypnatiq-network-observatory)**  
-  A Windows network observation and defense project that connects an application, destination, time, and supporting evidence before the user reviews a firewall decision. The PC1 firewall research now informs HypNO's direction toward replacing ESET's firewall role with deeper Windows and Microsoft Defender integration. [Visit the project site](https://hyp-no.netlify.app/).
+  A Windows network observation and defense project that connects an application, destination, time, and supporting evidence before the user reviews a firewall decision. Findings from the workstation hardening project now inform HypNO's Windows and Microsoft Defender integration. [Visit the project site](https://hyp-no.netlify.app/).
 
 - **[Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)**  
   An isolated Hyper-V environment for testing Windows Server, OPNsense, identity, DNS, Group Policy, segmentation, certificate authentication, and network access before building the physical network.
