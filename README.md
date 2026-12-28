@@ -1,8 +1,8 @@
 # Hanzley Philippeaux
 
-I work in desktop and endpoint support, with more than three years of experience supporting Windows users across healthcare and self-storage environments. I use GitHub to document what I built, how I tested it, and what the results showed.
+I work in desktop and endpoint support, with more than three years of IT experience backed by 10 years of people and operations leadership. I support Windows users across healthcare and multi-site environments, troubleshoot endpoint and network issues, guide technicians, and document work so others can repeat it.
 
-My projects cover hands-on IT support, technical training, Windows network investigation, network engineering labs, and packet analysis.
+I use GitHub to show what I built, how I tested it, and what the results demonstrated. My projects cover hands-on IT support, technical training, Windows network investigation, network engineering labs, practical automation, and packet analysis.
 
 ## Projects
 
@@ -31,14 +31,3 @@ My projects cover hands-on IT support, technical training, Windows network inves
 ## More public work
 
 - **[AI-Assisted Technical Project Workflow](https://github.com/hypnatiq/ai-assisted-technical-project-workflow)** explains how I compare AI-assisted work with my own tests and evidence.
-- **[HypBot Discord Server Builder](https://github.com/hypnatiq/hypbot-discord-server-builder)** shows how I plan, verify, and reverse Discord server changes.
-- **[Hypnatiq DPI Calibrator](https://github.com/hypnatiq/hypnatiq-dpi-calibrator)** documents how I test Windows mouse settings and restore the original values.
-- **[Project Handoff Verification Toolkit](https://github.com/hypnatiq/project-handoff-verification-toolkit)** contains PowerShell tools for checking file transfers and identifying what changed.
-
-## How I work
-
-I start with the problem, record what still works, change one condition at a time when possible, and repeat the original task after each correction. I keep the result, failed tests, and next useful check together so another person can follow the work.
-
-[LinkedIn](https://www.linkedin.com/in/hanzleyphil/)  
-[View all public repositories](https://github.com/hypnatiq?tab=repositories)
-
